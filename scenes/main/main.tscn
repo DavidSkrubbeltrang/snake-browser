@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dmh6qsn7mhk0r"]
+
+[ext_resource type="PackedScene" uid="uid://pqpyy05wbphe" path="res://scenes/snake/snake.tscn" id="1_hyk8p"]
+
+[node name="main" type="Node2D"]
+
+[node name="snake" parent="." instance=ExtResource("1_hyk8p")]

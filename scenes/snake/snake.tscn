@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://pqpyy05wbphe"]
+
+[ext_resource type="Script" uid="uid://cluqh1yqfgp57" path="res://scenes/snake/snake.gd" id="1_uqw23"]
+[ext_resource type="Texture2D" uid="uid://mlmjlplw2whc" path="res://scenes/snake/icon.svg" id="2_h1wbu"]
+
+[node name="snake" type="Sprite2D"]
+texture = ExtResource("2_h1wbu")
+script = ExtResource("1_uqw23")
